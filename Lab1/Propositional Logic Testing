@@ -1,1 +1,41 @@
 
+#include <iostream>
+using namespace std;
+
+int main() {
+    int A, B;
+
+    cout << "===== LOGIC GATE TEST =====" << endl;
+
+    cout << "Enter A (0 or 1): ";
+    cin >> A;
+
+    cout << "Enter B (0 or 1): ";
+    cin >> B;
+
+    cout << "\n===== RESULT =====" << endl;
+
+    // AND Gate
+    cout << "AND  : " << (A && B) << endl;
+
+    // OR Gate
+    cout << "OR   : " << (A || B) << endl;
+
+    // NOT Gate
+    cout << "NOT A: " << (!A) << endl;
+    cout << "NOT B: " << (!B) << endl;
+
+    // XOR Gate
+    cout << "XOR  : " << (A != B) << endl;
+
+    // NAND Gate
+    cout << "NAND : " << !(A && B) << endl;
+
+    // NOR Gate
+    cout << "NOR  : " << !(A || B) << endl;
+
+    // XNOR Gate
+    cout << "XNOR : " << (A == B) << endl;
+
+    return 0;
+}
